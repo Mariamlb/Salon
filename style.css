@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.para{
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    padding-top: 65px;
+}
+.p2{
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+.pic{
+    background-image: url('img/beauty\ salon\ design\ -\ farnaz\ Dardaee.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    border-radius: 10px;
+    padding-top: 170px;
+    box-shadow: 3px 3px 12px rgb(139, 139, 139);
+}
+h2{
+    color: rgb(114, 86, 91);
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+.strong{
+    color: rgb(114, 86, 91);
+}
+p{
+    font-family: 'Playfair Display', serif;
+}
+.card-title{
+    color: rgb(111, 59, 74);
+    font-family: 'Playfair Display', serif;
+}
+.section{
+    background-color: rgb(240, 229, 225);
+    padding-top: 10px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 12px rgb(139, 139, 139);
+}
+.card{
+    background-color: rgb(248, 245, 245);
+}
+.img{
+    margin-left: 80px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+
+}
+.navbar{
+    background-color:rgb(255, 246, 246) ;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    color:  rgb(114, 86, 91);;
+}
